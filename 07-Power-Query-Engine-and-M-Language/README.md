@@ -50,6 +50,7 @@ Become an elite Power Query architect by mastering M Language code and engine in
 | **82** | Reference Outside Scope | `8m 11s` | [Ep82-Reference-Outside-Scope](Ep82-Reference-Outside-Scope/README.md) | [YouTube](https://www.youtube.com/watch?v=M4sCUumYySA) | [Sample Data](https://docs.google.com/spreadsheets/d/1WS-2xNo4vVyKoo2OpGcu5sUT80aQNJ0B/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **83** | Complex Date Transformations | `19m 58s` | [Ep83-Complex-Date-Transformations](Ep83-Complex-Date-Transformations/README.md) | [YouTube](https://www.youtube.com/watch?v=XK3_aE9c7qs) | [Sample Data](https://docs.google.com/spreadsheets/d/1E3DG8f0uSnhfkGwGHvr0grmO01ytu6_e/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **84** | Practical Exercise - 4 | `31m 25s` | [Ep84-Practical-Exercise-4](Ep84-Practical-Exercise-4/README.md) | [YouTube](https://www.youtube.com/watch?v=v-9cqEW-iUU) | [Sample Data](https://drive.google.com/drive/folders/1dU6m1ozyixXW7qhCUWvTXmsqRSHjnT2j?usp=sharing) |
+| **85** | Advanced Combining | `0m 0s` | [Ep85-Advanced-Combining](Ep85-Advanced-Combining/README.md) | [YouTube](https://www.youtube.com/watch?v=jLC1NGpGuwA) | Included |
 
 ---
 
