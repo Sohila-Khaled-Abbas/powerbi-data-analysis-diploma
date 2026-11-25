@@ -97,3 +97,4 @@ Use this tracker to log your self-study progress through the diploma. A checked 
 | [ ] | **83** | Complex Date Transformations | `19m 58s` | [Ep83-Complex-Date-Transformations](07-Power-Query-Engine-and-M-Language/Ep83-Complex-Date-Transformations/README.md) | | | | | |
 | [ ] | **84** | Practical Exercise - 4 | `31m 25s` | [Ep84-Practical-Exercise-4](07-Power-Query-Engine-and-M-Language/Ep84-Practical-Exercise-4/README.md) | | | | | |
 | [ ] | **85** | Advanced Combining | `0m 0s` | [Ep85-Advanced-Combining](07-Power-Query-Engine-and-M-Language/Ep85-Advanced-Combining/README.md) | | | | | |
+| [ ] | **86** | Previous Row | `?` | [Ep86-Previous-Row](07-Power-Query-Engine-and-M-Language/Ep86-Previous-Row/README.md) | | | | | |
