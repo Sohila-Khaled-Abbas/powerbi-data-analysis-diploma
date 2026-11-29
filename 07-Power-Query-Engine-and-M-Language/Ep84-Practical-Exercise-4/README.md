@@ -44,6 +44,19 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Practical Exercise - 4.pbix](Practical%20Exercise%20-%204.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `All_Sales_Data`, `Laptops_Sales`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `All_Sales_Data` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered rows` (`Table.SelectRows`: filter rows) -> `Invoked custom function` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Removed other columns` (`Table.SelectColumns`: keep selected columns) -> `Renamed sheet column` (`Table.RenameColumns`: rename columns) -> `Expanded TransformedData` (`Table.ExpandTableColumn`: expand nested-table columns) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) -> `Reordered columns` (`Table.ReorderColumns`: reorder columns) |
+| `Laptops_Sales` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered sheets` (`Table.SelectRows`: filter rows) -> `Invoked function` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Kept product and data` (`Table.SelectColumns`: keep selected columns) -> `Renamed product` (`Table.RenameColumns`: rename columns) -> `Expanded data` (`Table.ExpandTableColumn`: expand nested-table columns) -> `Changed types` (`Table.TransformColumnTypes`: set column data types) |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## ✅ Self-Study Checklist
 
 - [ ] Watch the full episode on YouTube

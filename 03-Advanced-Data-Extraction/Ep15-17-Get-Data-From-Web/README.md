@@ -88,6 +88,23 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**.
 ---
 
+## Power BI File Walkthroughs
+
+The following notes summarize the Power Query steps and model metadata saved in the Power BI files. They describe the files as they are now; they do not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+### `get data from web.pbix`
+
+File: [get data from web.pbix](get%20data%20from%20web.pbix).
+
+**Loaded model tables:** `'GDP forecast or estimate (million US$) by country'`, `'Most Active Stocks'`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `'GDP forecast or estimate (million US$) by country'` | Source: `Web.BrowserContents` (read web page content). `Extracted Table From Html` (`Html.Table`: apply this saved query step) -> `Promoted Headers` (`Table.PromoteHeaders`: promote the first data row to headers) |
+| `'Most Active Stocks'` | Source: `Table.Combine` (append tables). `Split Column by Delimiter` (`Table.SplitColumn`: split a column) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) -> `Renamed Columns` (`Table.RenameColumns`: rename columns) -> `Removed Columns` (`Table.RemoveColumns`: remove columns) -> `Changed Type1` (`Table.TransformColumnTypes`: set column data types) -> `Removed Blank Rows` (`Table.SelectRows`: filter rows) |
+
+> To reproduce a query, open its PBIX/PBIT in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

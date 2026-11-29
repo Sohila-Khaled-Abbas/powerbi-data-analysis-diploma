@@ -44,6 +44,18 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Monthly Sales (Actual vs Budget).pbix](Monthly%20Sales%20%28Actual%20vs%20Budget%29.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `'Monthly Sales'`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `'Monthly Sales'` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

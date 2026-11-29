@@ -46,6 +46,18 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Frequency vs. Sequence Analysis.pbix](Frequency%20vs.%20Sequence%20Analysis.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `SalesPerformanceData`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `SalesPerformanceData` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) -> `Inserted subtraction` (`Table.AddColumn`: add a column calculated by subtraction) -> `Inserted conditional column` (`Table.AddColumn`: add a column using conditional logic) -> `Grouped rows` (`Table.Group`: group rows and aggregate) -> `Filtered rows` (`Table.SelectRows`: filter rows) -> `Sorted rows` (`Table.Sort`: sort rows) |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

@@ -43,6 +43,18 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Context vs Logic (Case Study).pbix](Context%20vs%20Logic%20%28Case%20Study%29.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `SalesRep`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `SalesRep` | Source: `Excel.Workbook` (read an Excel workbook). No additional top-level Applied Steps are saved. |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

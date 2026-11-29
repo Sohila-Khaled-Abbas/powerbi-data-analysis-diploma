@@ -2,7 +2,7 @@
 
 > **Course:** Microsoft Power BI Data Analysis Diploma (دبلومة تحليل البيانات)  
 > **Instructor:** Essam Elsayed (عصام الصياد) - Microsoft Certified Trainer  
-> **Total Episodes:** 84 Lectures | Comprehensive Power BI, Power Query & M Language
+> **Total Episodes:** 87 Lectures | Comprehensive Power BI, Power Query & M Language
 
 ---
 
@@ -96,3 +96,6 @@ Use this tracker to log your self-study progress through the diploma. A checked 
 | [ ] | **82** | Reference Outside Scope | `8m 11s` | [Ep82-Reference-Outside-Scope](07-Power-Query-Engine-and-M-Language/Ep82-Reference-Outside-Scope/README.md) | | | | | |
 | [ ] | **83** | Complex Date Transformations | `19m 58s` | [Ep83-Complex-Date-Transformations](07-Power-Query-Engine-and-M-Language/Ep83-Complex-Date-Transformations/README.md) | | | | | |
 | [ ] | **84** | Practical Exercise - 4 | `31m 25s` | [Ep84-Practical-Exercise-4](07-Power-Query-Engine-and-M-Language/Ep84-Practical-Exercise-4/README.md) | | | | | |
+| [ ] | **85** | Advanced Combining | `30m 1s` | [Ep85-Advanced-Combining](07-Power-Query-Engine-and-M-Language/Ep85-Advanced-Combining/README.md) | | | | | |
+| [ ] | **86** | Previous Row | `14m 44s` | [Ep86-Previous-Row](07-Power-Query-Engine-and-M-Language/Ep86-Previous-Row/README.md) | | | | | |
+| [ ] | **87** | Table.Skip | `12m 59s` | [Ep87-TableSkip](07-Power-Query-Engine-and-M-Language/Ep87-TableSkip/README.md) | | | | | |

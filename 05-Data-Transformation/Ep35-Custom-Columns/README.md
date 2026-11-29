@@ -43,6 +43,26 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Custom CL.pbix](Custom%20CL.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `dimCustomer`, `dimDate`, `dimEmployee`, `dimStockItem`, `dimSupplier`, `fctPurchase`, `fctSale`, `'Unique Languages'`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `dimCustomer` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+| `dimDate` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+| `dimEmployee` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+| `dimStockItem` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+| `dimSupplier` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+| `fctPurchase` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) |
+| `'Unique Languages'` | Source: a preceding query or inline M expression. No additional top-level Applied Steps are saved. |
+
+**Saved model relationships:** `fctSale.CustomerID` -> `dimCustomer.CustomerID`; `fctPurchase.StockItemID` -> `dimStockItem.'Stock Item ID'`; `fctSale.StockItemID` -> `dimStockItem.'Stock Item ID'`; `fctPurchase.SupplierID` -> `dimSupplier.SupplierID`; `dimEmployee.Languages` -> `'Unique Languages'.Languages`.
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

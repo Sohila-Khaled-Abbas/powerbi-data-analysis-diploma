@@ -68,6 +68,26 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Essam Elsayad.pbix](Essam%20Elsayad.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `'Data Types Overview'`, `'Datatype Number'`, `dimDate`, `fctSales`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `'Data Types Overview'` | Source: `Excel.Workbook` (read an Excel workbook). `Data Types_Sheet` (select the workbook object or navigation result) -> `Removed Top Rows` (`Table.Skip`: skip leading rows) -> `Promoted Headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Add Time/Time/Timezon Column` (`Table.AddColumn`: add a custom or derived column) -> `Add Binary Column` (`Table.AddColumn`: add a custom or derived column) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) -> `Reordered Columns` (`Table.ReorderColumns`: reorder columns) |
+| `dimDate` | Source: `Excel.Workbook` (read an Excel workbook). `dimDate_Sheet` (select the workbook object or navigation result) -> `Promoted Headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) |
+| `fctSales` | Source: `Excel.Workbook` (read an Excel workbook). `fctSale_Sheet` (select the workbook object or navigation result) -> `Promoted Headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Duplicated Column` (`Table.DuplicateColumn`: duplicate a column) -> `Reordered Columns` (`Table.ReorderColumns`: reorder columns) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) -> `Added Custom` (`Table.AddColumn`: add a custom or derived column) -> `Custom1` (`Table.AddColumn`: add a custom or derived column) -> `Custom2` (`Table.AddColumn`: add a custom or derived column) -> `Custom3` (`Table.AddColumn`: add a custom or derived column) -> `Changed Type1` (`Table.TransformColumnTypes`: set column data types) |
+
+**Saved measures:** `TotalSales` (table `'Data Types Overview'`), `Sales` (table `fctSales`).
+
+**Saved model relationships:** `fctSales.OrderDate` -> `dimDate.Date`.
+
+**Report visuals found in the PBIX package:** `tableEx` (1 visual(s)).
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

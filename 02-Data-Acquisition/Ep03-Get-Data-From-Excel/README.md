@@ -54,6 +54,25 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthroughs
+
+The following notes summarize the Power Query steps and model metadata saved in the Power BI files. They describe the files as they are now; they do not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+### `Excel Data.pbix`
+
+File: [Excel Data.pbix](Excel%20Data.pbix).
+
+**Loaded model tables:** `EmployeesDatabase`, `FullData`, `SalesDatabase`, `SalesTable`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `EmployeesDatabase` | Source: `Folder.Files` (list files in a folder). `Filtered Hidden Files1` (`Table.SelectRows`: filter rows) -> `Invoke Custom Function1` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Renamed Columns1` (`Table.RenameColumns`: rename columns) -> `Removed Other Columns1` (`Table.SelectColumns`: keep selected columns) -> `Expanded Table Column1` (`Table.ExpandTableColumn`: expand nested-table columns) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) -> `Renamed Columns` (`Table.RenameColumns`: rename columns) -> `Replaced Value` (`Table.ReplaceValue`: replace selected values) |
+| `FullData` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered Rows` (`Table.SelectRows`: filter rows) -> `Removed Columns` (`Table.RemoveColumns`: remove columns) -> `Filtered Rows1` (`Table.SelectRows`: filter rows) -> `Removed Columns1` (`Table.RemoveColumns`: remove columns) -> `Expanded Data` (`Table.ExpandTableColumn`: expand nested-table columns) -> `Removed Duplicates` (`Table.Distinct`: remove duplicate rows) -> `Promoted Headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) |
+| `SalesDatabase` | Source: `Excel.Workbook` (read an Excel workbook). `SalesDatabase_Sheet` (select the workbook object or navigation result) |
+| `SalesTable` | Source: `Excel.Workbook` (read an Excel workbook). `SalesTable_Table` (select the workbook object or navigation result) |
+
+> To reproduce a query, open its PBIX/PBIT in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

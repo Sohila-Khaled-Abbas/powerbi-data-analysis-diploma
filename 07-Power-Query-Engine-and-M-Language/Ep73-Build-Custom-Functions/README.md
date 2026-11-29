@@ -50,6 +50,21 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Build Custom Functions.pbix](Build%20Custom%20Functions.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `Alex`, `Aswan`, `Cairo`, `Tanta`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `Alex` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered Sheets` (`Table.SelectRows`: filter rows) -> `Invoked Custom Function` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Removed Other Columns` (`Table.SelectColumns`: keep selected columns) -> `Drill down` (select a value from the preceding navigation result) |
+| `Aswan` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered Sheets` (`Table.SelectRows`: filter rows) -> `Invoked Custom Function` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Removed Other Columns` (`Table.SelectColumns`: keep selected columns) -> `Drill down` (select a value from the preceding navigation result) |
+| `Cairo` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered Sheets` (`Table.SelectRows`: filter rows) -> `Invoked Custom Function` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Removed Other Columns` (`Table.SelectColumns`: keep selected columns) -> `Drill down` (select a value from the preceding navigation result) |
+| `Tanta` | Source: `Excel.Workbook` (read an Excel workbook). `Filtered Sheets` (`Table.SelectRows`: filter rows) -> `Invoked Custom Function` (`Table.AddColumn`: invoke a custom transform for each input row or file) -> `Removed Other Columns` (`Table.SelectColumns`: keep selected columns) -> `Drill down` (select a value from the preceding navigation result) |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

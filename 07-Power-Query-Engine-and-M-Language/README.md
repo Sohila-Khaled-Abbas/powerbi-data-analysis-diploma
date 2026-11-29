@@ -4,7 +4,7 @@
 
 > **Diploma:** Microsoft Power BI Data Analysis Diploma  
 > **Instructor:** Essam Elsayed (عصام الصياد) - Microsoft Certified Trainer  
-> **Total Lectures in Module:** `17`
+> **Total Lectures in Module:** `23`
 
 ---
 
@@ -50,6 +50,9 @@ Become an elite Power Query architect by mastering M Language code and engine in
 | **82** | Reference Outside Scope | `8m 11s` | [Ep82-Reference-Outside-Scope](Ep82-Reference-Outside-Scope/README.md) | [YouTube](https://www.youtube.com/watch?v=M4sCUumYySA) | [Sample Data](https://docs.google.com/spreadsheets/d/1WS-2xNo4vVyKoo2OpGcu5sUT80aQNJ0B/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **83** | Complex Date Transformations | `19m 58s` | [Ep83-Complex-Date-Transformations](Ep83-Complex-Date-Transformations/README.md) | [YouTube](https://www.youtube.com/watch?v=XK3_aE9c7qs) | [Sample Data](https://docs.google.com/spreadsheets/d/1E3DG8f0uSnhfkGwGHvr0grmO01ytu6_e/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **84** | Practical Exercise - 4 | `31m 25s` | [Ep84-Practical-Exercise-4](Ep84-Practical-Exercise-4/README.md) | [YouTube](https://www.youtube.com/watch?v=v-9cqEW-iUU) | [Sample Data](https://drive.google.com/drive/folders/1dU6m1ozyixXW7qhCUWvTXmsqRSHjnT2j?usp=sharing) |
+| **85** | Advanced Combining | `30m 1s` | [Ep85-Advanced-Combining](Ep85-Advanced-Combining/README.md) | [YouTube](https://www.youtube.com/watch?v=jLC1NGpGuwA) | [Sample Data](https://drive.google.com/drive/folders/1vqMQBqqQTGMLKgsLsnv_CCeVC4b8gdpV?usp=sharing) |
+| **86** | Previous Row | `14m 44s` | [Ep86-Previous-Row](Ep86-Previous-Row/README.md) | [YouTube](https://www.youtube.com/watch?v=nQ_Yw9MUAPE) | [Sample Data](https://docs.google.com/spreadsheets/d/1RMRTOcjQzPQTKPU0F4-Y1m48hLu1LCA1/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
+| **87** | Table.Skip | `12m 59s` | [Ep87-TableSkip](Ep87-TableSkip/README.md) | [YouTube](https://www.youtube.com/watch?v=hAPBKr6fAn4) | [Sample Data](https://docs.google.com/spreadsheets/d/1zC3pMwfbi46nUEoDpqyxhI1w7y5yjW09/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 
 ---
 

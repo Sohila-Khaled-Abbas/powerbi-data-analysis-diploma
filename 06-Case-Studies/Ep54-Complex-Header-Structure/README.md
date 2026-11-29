@@ -45,6 +45,18 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Complex Header Structure.pbix](Complex%20Header%20Structure.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `'Complex Header Structure Case'`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `'Complex Header Structure Case'` | Source: `Excel.Workbook` (read an Excel workbook). `Complex Header Structure Case_sheet` (select the workbook object or navigation result) -> `Filter null and whitespace` (apply this saved query step) -> `Removed top rows` (`Table.Skip`: skip leading rows) -> `Removed other columns` (`Table.SelectColumns`: keep selected columns) |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

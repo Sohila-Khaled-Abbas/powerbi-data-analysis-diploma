@@ -47,6 +47,23 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Null vs Blank.pbix](Null%20vs%20Blank.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `'Esam Elsayad'`, `Sheet1`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `'Esam Elsayad'` | Source: `Table.FromRows` (create a table from rows). No additional top-level Applied Steps are saved. |
+| `Sheet1` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) -> `Promoted headers` (`Table.PromoteHeaders`: promote the first data row to headers) -> `Inserted text length` (`Table.AddColumn`: add a column containing text lengths) -> `Inserted text length 1` (`Table.AddColumn`: add a column containing text lengths) -> `Inserted text length 2` (`Table.AddColumn`: add a column containing text lengths) -> `Replaced value` (`Table.ReplaceValue`: replace selected values) |
+
+**Saved measures:** `'Text 1'` (table `'Esam Elsayad'`), `'Text 2'` (table `'Esam Elsayad'`), `'Full Text'` (table `'Esam Elsayad'`).
+
+**Report visuals found in the PBIX package:** `cardVisual` (3 visual(s)).
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

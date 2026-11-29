@@ -44,6 +44,18 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Practical Exercise - 3.pbix](Practical%20Exercise%20-%203.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `OrdersTable`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `OrdersTable` | Source: `Excel.Workbook` (read an Excel workbook). `Navigation 1` (select the workbook object or navigation result) -> `Removed columns` (`Table.RemoveColumns`: remove columns) -> `Removed blank rows` (`Table.SelectRows`: filter rows) -> `Trimmed text` (`Table.TransformColumns`: transform values in selected columns) -> `Marked key columns` (`Table.AddKey`: declare key columns) -> `Merged columns` (`Table.CombineColumns`: combine columns) -> `Renamed columns` (`Table.RenameColumns`: rename columns) -> `Capitalized each word` (`Table.TransformColumns`: transform values in selected columns) -> `Lowercased text` (`Table.TransformColumns`: transform values in selected columns) -> `Split column by delimiter` (`Table.SplitColumn`: split a column) -> `Replaced value` (`Table.ReplaceValue`: replace selected values) -> `Lowercased text 1` (`Table.TransformColumns`: transform values in selected columns) -> `Merged queries` (`Table.NestedJoin`: merge tables into a nested join result) -> `Expanded Cat_Helper` (`Table.ExpandTableColumn`: expand nested-table columns) -> `Reordered columns` (`Table.ReorderColumns`: reorder columns) -> `Removed columns 1` (`Table.RemoveColumns`: remove columns) -> `Replaced value 1` (`Table.ReplaceValue`: replace selected values) -> `Split column by delimiter 1` (`Table.SplitColumn`: split a column) -> `Lowercased text 2` (`Table.TransformColumns`: transform values in selected columns) -> `Merged queries 1` (`Table.NestedJoin`: merge tables into a nested join result) -> `Expanded Country_Helper` (`Table.ExpandTableColumn`: expand nested-table columns) -> `Reordered columns 1` (`Table.ReorderColumns`: reorder columns) -> `Removed columns 2` (`Table.RemoveColumns`: remove columns) -> `Changed column type with locale` (`Table.TransformColumnTypes`: set types using a specified locale) -> `Changed column type with locale 1` (`Table.TransformColumnTypes`: set types using a specified locale) -> `Replaced value 2` (`Table.ReplaceValue`: replace selected values) -> `Changed column type` (`Table.TransformColumnTypes`: set column data types) -> `Replaced errors` (`Table.ReplaceErrorValues`: replace selected errors) |
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

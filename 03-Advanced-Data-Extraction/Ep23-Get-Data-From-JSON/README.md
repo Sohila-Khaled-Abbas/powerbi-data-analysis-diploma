@@ -46,6 +46,22 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**.
 ---
 
+## Power BI File Walkthroughs
+
+The following notes summarize the Power Query steps and model metadata saved in the Power BI files. They describe the files as they are now; they do not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+### `JSON.pbix`
+
+File: [JSON.pbix](JSON.pbix).
+
+**Loaded model tables:** `'Essam Elsayad'`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `'Essam Elsayad'` | Source: `Json.Document` (parse JSON data). `Converted to Table` (`Table.FromRecords`: create a table from records) -> `Expanded followers_v3` (`Table.ExpandListColumn`: expand list values into rows) -> `Expanded followers_v31` (`Table.ExpandRecordColumn`: expand record fields) -> `Changed Type` (`Table.TransformColumnTypes`: set column data types) -> `Added Custom` (`Table.AddColumn`: add a custom or derived column) -> `Changed Type1` (`Table.TransformColumnTypes`: set column data types) |
+
+> To reproduce a query, open its PBIX/PBIT in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.

@@ -1,6 +1,6 @@
 # Episode-by-Episode Learning Resources
 
-> A practical companion for all 83 lessons. Each episode below is written as a small learning lab: start from its actual tracked source files, rebuild the Power Query work, use an existing PBIX/PBIT only as a reference, and validate the result.
+> A practical companion for all 87 lessons. Each episode below is written as a small learning lab: start from its actual tracked source files, rebuild the Power Query work, use an existing PBIX/PBIT only as a reference, and validate the result.
 
 ## Important note about the source files
 
@@ -2631,6 +2631,68 @@ Verify unified row counts against both source files; confirm zero cell errors an
 **Evidence to keep**
 
 Save your validated `.pbix` solution model or consolidated Excel workbook with documented query steps and row reconciliation.
+
+---
+
+### Ep. 85 · Advanced Combining
+
+**Lesson notes:** [Open the episode README](<../07-Power-Query-Engine-and-M-Language/Ep85-Advanced-Combining/README.md>)
+
+**Actual files tracked in this lesson folder:**
+
+- [`Year - 2005.xlsx`](<../07-Power-Query-Engine-and-M-Language/Ep85-Advanced-Combining/Year%20-%202005.xlsx>) — Excel workbook
+- [`Year - 2006.xlsx`](<../07-Power-Query-Engine-and-M-Language/Ep85-Advanced-Combining/Year%20-%202006.xlsx>) — Excel workbook
+- [`Year - 2007.xlsx`](<../07-Power-Query-Engine-and-M-Language/Ep85-Advanced-Combining/Year%20-%202007.xlsx>) — Excel workbook
+
+Open the three annual workbooks and inspect their actual tables, schemas, and row grain before following the combining workflow in the lecture.
+
+**Episode-specific task**
+
+Rebuild the lesson's advanced combining workflow using the supplied annual files.
+
+**Validation checkpoint**
+
+Compare source and output schemas, reconcile row counts, and check whether any source year has missing or differently typed columns.
+
+---
+
+### Ep. 86 · Previous Row
+
+**Lesson notes:** [Open the episode README](<../07-Power-Query-Engine-and-M-Language/Ep86-Previous-Row/README.md>)
+
+**Actual files tracked in this lesson folder:**
+
+- [`Previous_Row.xlsx`](<../07-Power-Query-Engine-and-M-Language/Ep86-Previous-Row/Previous_Row.xlsx>) — Excel workbook
+
+Inspect the source order and identify the row values used by the lesson before reproducing its previous-row example.
+
+**Episode-specific task**
+
+Recreate the lesson's previous-row transformation and explain how row ordering affects the result.
+
+**Validation checkpoint**
+
+Check the first row, row boundaries, and behavior after changing the source order.
+
+---
+
+### Ep. 87 · Table.Skip
+
+**Lesson notes:** [Open the episode README](<../07-Power-Query-Engine-and-M-Language/Ep87-TableSkip/README.md>)
+
+**Actual files tracked in this lesson folder:**
+
+- [`Table_Skip.xlsx`](<../07-Power-Query-Engine-and-M-Language/Ep87-TableSkip/Table_Skip.xlsx>) — Excel workbook
+
+Inspect the workbook's input rows and reproduce the `Table.Skip` example from the lesson.
+
+**Episode-specific task**
+
+Apply `Table.Skip` to the supplied data and explain which rows are omitted and why.
+
+**Validation checkpoint**
+
+Confirm the resulting first and last rows and verify the row-count difference against the source.
 
 
 ## Final review checklist

@@ -50,6 +50,23 @@ This episode folder contains the following hands-on practice assets:
 > 💡 **How to use:** Open `.pbix` files in **Microsoft Power BI Desktop**; and Open `.xlsx` files in **Microsoft Excel** to inspect source tables, verify data types, and follow along with the transformations.
 ---
 
+## Power BI File Walkthrough
+
+This walkthrough reflects the saved Power Query and semantic-model definitions in [Multi-Source Data Integration & Modeling (Case Study).pbix](Multi-Source%20Data%20Integration%20%26%20Modeling%20%28Case%20Study%29.pbix). It documents the current file contents and does not infer steps from the lecture. Machine-specific source paths are intentionally omitted.
+
+**Loaded model tables:** `CategoryDatabase`, `CustomerDatabase`, `ProductDatabase`, `SalesDatabase`.
+
+| Query | Saved source and applied steps |
+|---|---|
+| `CategoryDatabase` | Source: `Excel.Workbook` (read an Excel workbook). No additional top-level Applied Steps are saved. |
+| `CustomerDatabase` | Source: `Csv.Document` (read a delimited text file). No additional top-level Applied Steps are saved. |
+| `ProductDatabase` | Source: `Pdf.Tables` (read tables from a PDF). No additional top-level Applied Steps are saved. |
+| `SalesDatabase` | Source: `Folder.Files` (list files in a folder). `Filtered hidden files` (`Table.SelectRows`: filter rows) -> `Added custom` (apply this saved query step) |
+
+**Saved model relationships:** `SalesDatabase.'Product ID'` -> `ProductDatabase.'Product ID'`; `SalesDatabase.'Customer ID'` -> `CustomerDatabase.'Customer ID'`; `ProductDatabase.'Category Code'` -> `CategoryDatabase.'Category Code'`.
+
+> To reproduce these steps, open the PBIX in Power BI Desktop and inspect the named query in **Transform data -> Applied Steps**. Verify local source parameters and paths before refreshing.
+
 ## 📝 Self-Study & Hands-On Practice Checklist
 
 - [ ] Watch the lecture video carefully and take notes.
