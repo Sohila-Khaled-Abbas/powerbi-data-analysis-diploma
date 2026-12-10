@@ -100,3 +100,4 @@ Use this tracker to log your self-study progress through the diploma. A checked 
 | [ ] | **86** | Previous Row | `14m 44s` | [Ep86-Previous-Row](07-Power-Query-Engine-and-M-Language/Ep86-Previous-Row/README.md) | | | | | |
 | [ ] | **87** | Table.Skip | `12m 59s` | [Ep87-TableSkip](07-Power-Query-Engine-and-M-Language/Ep87-TableSkip/README.md) | | | | | |
 | [ ] | **88** | Dynamic Header Detection | `8m 11s` | [Ep88-Dynamic-Header-Detection](07-Power-Query-Engine-and-M-Language/Ep88-Dynamic-Header-Detection/README.md) | | | | | |
+| [ ] | **89** | Filtering Headers | `0m 0s` | [Ep89-Filtering-Headers](07-Power-Query-Engine-and-M-Language/Ep89-Filtering-Headers/README.md) | | | | | |
