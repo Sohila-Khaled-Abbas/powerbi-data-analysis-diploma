@@ -55,6 +55,7 @@ Become an elite Power Query architect by mastering M Language code and engine in
 | **87** | Table.Skip | `12m 59s` | [Ep87-TableSkip](Ep87-TableSkip/README.md) | [YouTube](https://www.youtube.com/watch?v=hAPBKr6fAn4) | [Sample Data](https://docs.google.com/spreadsheets/d/1zC3pMwfbi46nUEoDpqyxhI1w7y5yjW09/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **88** | Dynamic Header Detection | `8m 11s` | [Ep88-Dynamic-Header-Detection](Ep88-Dynamic-Header-Detection/README.md) | [YouTube](https://www.youtube.com/watch?v=l-I1NpQNSK8) | [Sample Data](https://docs.google.com/spreadsheets/d/1NTg3xqnyUIXCGCtWTrh8tGb0xRsXsc_4/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **89** | Filtering Headers | `0m 0s` | [Ep89-Filtering-Headers](Ep89-Filtering-Headers/README.md) | [YouTube](https://www.youtube.com/watch?v=y20ndSeK3PM) | Included |
+| **90** | Advanced Transpose R-C | `15m 33s` | [Ep90-Advanced-Transpose-R-C](Ep90-Advanced-Transpose-R-C/README.md) | [YouTube](https://www.youtube.com/watch?v=0s22bgF2f_c) | [Sample Data](https://docs.google.com/spreadsheets/d/1z09ukt9tWwvkjNUkfwfrhbsHrXQ-5xwy/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 
 ---
 
