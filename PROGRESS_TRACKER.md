@@ -102,3 +102,4 @@ Use this tracker to log your self-study progress through the diploma. A checked 
 | [ ] | **88** | Dynamic Header Detection | `8m 11s` | [Ep88-Dynamic-Header-Detection](07-Power-Query-Engine-and-M-Language/Ep88-Dynamic-Header-Detection/README.md) | | | | | |
 | [ ] | **89** | Filtering Headers | `0m 0s` | [Ep89-Filtering-Headers](07-Power-Query-Engine-and-M-Language/Ep89-Filtering-Headers/README.md) | | | | | |
 | [ ] | **90** | Advanced Transpose R-C | `15m 33s` | [Ep90-Advanced-Transpose-R-C](07-Power-Query-Engine-and-M-Language/Ep90-Advanced-Transpose-R-C/README.md) | | | | | |
+| [ ] | **91** | Modulo | `0m 0s` | [Ep91-Modulo](07-Power-Query-Engine-and-M-Language/Ep91-Modulo/README.md) | | | | | |
