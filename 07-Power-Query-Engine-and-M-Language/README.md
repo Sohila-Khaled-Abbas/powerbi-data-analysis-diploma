@@ -57,6 +57,7 @@ Become an elite Power Query architect by mastering M Language code and engine in
 | **89** | Filtering Headers | `0m 0s` | [Ep89-Filtering-Headers](Ep89-Filtering-Headers/README.md) | [YouTube](https://www.youtube.com/watch?v=y20ndSeK3PM) | Included |
 | **90** | Advanced Transpose R-C | `15m 33s` | [Ep90-Advanced-Transpose-R-C](Ep90-Advanced-Transpose-R-C/README.md) | [YouTube](https://www.youtube.com/watch?v=0s22bgF2f_c) | [Sample Data](https://docs.google.com/spreadsheets/d/1z09ukt9tWwvkjNUkfwfrhbsHrXQ-5xwy/edit?usp=sharing&ouid=106512834842891247892&rtpof=true&sd=true) |
 | **91** | Modulo | `0m 0s` | [Ep91-Modulo](Ep91-Modulo/README.md) | [YouTube](https://www.youtube.com/watch?v=6A9o-wcNAhA) | Included |
+| **92** | Advanced Unstacking | `0m 0s` | [Ep92-Advanced-Unstacking](Ep92-Advanced-Unstacking/README.md) | [YouTube](https://www.youtube.com/watch?v=iRm7MmfNWGU) | Included |
 
 ---
 
