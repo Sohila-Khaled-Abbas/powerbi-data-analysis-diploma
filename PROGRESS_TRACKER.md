@@ -104,3 +104,4 @@ Use this tracker to log your self-study progress through the diploma. A checked 
 | [ ] | **90** | Advanced Transpose R-C | `15m 33s` | [Ep90-Advanced-Transpose-R-C](07-Power-Query-Engine-and-M-Language/Ep90-Advanced-Transpose-R-C/README.md) | | | | | |
 | [ ] | **91** | Modulo | `0m 0s` | [Ep91-Modulo](07-Power-Query-Engine-and-M-Language/Ep91-Modulo/README.md) | | | | | |
 | [ ] | **92** | Advanced Unstacking | `0m 0s` | [Ep92-Advanced-Unstacking](07-Power-Query-Engine-and-M-Language/Ep92-Advanced-Unstacking/README.md) | | | | | |
+| [ ] | **93** | Dynamic Data Source | `0m 0s` | [Ep93-Dynamic-Data-Source](07-Power-Query-Engine-and-M-Language/Ep93-Dynamic-Data-Source/README.md) | | | | | |
