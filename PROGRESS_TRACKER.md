@@ -105,3 +105,4 @@ Use this tracker to log your self-study progress through the diploma. A checked 
 | [ ] | **91** | Modulo | `0m 0s` | [Ep91-Modulo](07-Power-Query-Engine-and-M-Language/Ep91-Modulo/README.md) | | | | | |
 | [ ] | **92** | Advanced Unstacking | `0m 0s` | [Ep92-Advanced-Unstacking](07-Power-Query-Engine-and-M-Language/Ep92-Advanced-Unstacking/README.md) | | | | | |
 | [ ] | **93** | Dynamic Data Source | `0m 0s` | [Ep93-Dynamic-Data-Source](07-Power-Query-Engine-and-M-Language/Ep93-Dynamic-Data-Source/README.md) | | | | | |
+| [ ] | **94** | Data Modeling Fundamental | `0m 0s` | [Ep94-Data-Modeling-Fundamental](07-Power-Query-Engine-and-M-Language/Ep94-Data-Modeling-Fundamental/README.md) | | | | | |

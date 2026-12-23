@@ -59,6 +59,7 @@ Become an elite Power Query architect by mastering M Language code and engine in
 | **91** | Modulo | `0m 0s` | [Ep91-Modulo](Ep91-Modulo/README.md) | [YouTube](https://www.youtube.com/watch?v=6A9o-wcNAhA) | Included |
 | **92** | Advanced Unstacking | `0m 0s` | [Ep92-Advanced-Unstacking](Ep92-Advanced-Unstacking/README.md) | [YouTube](https://www.youtube.com/watch?v=iRm7MmfNWGU) | Included |
 | **93** | Dynamic Data Source | `0m 0s` | [Ep93-Dynamic-Data-Source](Ep93-Dynamic-Data-Source/README.md) | [YouTube](https://www.youtube.com/watch?v=-q4ZIjznUD8) | Included |
+| **94** | Data Modeling Fundamental | `0m 0s` | [Ep94-Data-Modeling-Fundamental](Ep94-Data-Modeling-Fundamental/README.md) | [YouTube](https://www.youtube.com/watch?v=Yu_pJnZjABo) | Included |
 
 ---
 
